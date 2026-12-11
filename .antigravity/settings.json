@@ -1,6 +1,6 @@
 {
-  "planFirst": false,
-  "effort": "default",
+  "planFirst": true,
+  "effort": "low",
   "runner": "auto",
   "branchPerChat": false
 }
